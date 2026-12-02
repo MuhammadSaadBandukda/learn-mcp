@@ -7,7 +7,7 @@
 | `node` | `v24.14.0` | ✅ v24 or later |
 | `npm` | `11.9.0` | ✅ Installed |
 | `git` | `2.53.0.windows.2` | ✅ Installed |
-| `npx wrangler` | *(run `npx wrangler --version` in Git Bash)* | ⏳ Verify locally |
+| `npx wrangler` | `4.170.0` | ✅ Installed |
 
 ## Seven Checks
 
