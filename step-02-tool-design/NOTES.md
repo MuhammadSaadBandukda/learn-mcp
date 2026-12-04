@@ -42,3 +42,9 @@ npm run deploy
 ```
 
 Deployed endpoint: `https://learn-mcp-step-02.saadbandukda.workers.dev/mcp`.
+
+## Screenshots
+
+![Claude testing](claude.png)
+
+![ChatGPT testing](chatgpt.png)
